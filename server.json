@@ -1,0 +1,475 @@
+{
+	"Atomic":
+	{
+		"title": "Welcome to VEX PVP!",
+		"titlecolor":
+		{
+			"r": 1,
+			"g": 1,
+			"b": 1,
+			"a": 1
+		},
+		"tabs": [
+			{
+				"id": "AD01B004450A03623854DA83FD420657",
+				"buttoninfo":
+				{
+					"id": "AD01B004450A03623854DA83FD420657",
+					"title": "Settings & Rules",
+					"position": "NewEnumerator0",
+					"normal":
+					{
+						"backgroundcolor":
+						{
+							"r": 0.00060700002359226346,
+							"g": 0.028426000848412514,
+							"b": 0.07618500292301178,
+							"a": 1
+						},
+						"foregroundcolor":
+						{
+							"r": 1,
+							"g": 1,
+							"b": 1,
+							"a": 1
+						},
+						"bordercolor":
+						{
+							"r": 0,
+							"g": 0.44705900549888611,
+							"b": 0.50980401039123535,
+							"a": 1
+						},
+						"borderthickness": 0.10000000000000001,
+						"cornerradius": 0
+					},
+					"hovered":
+					{
+						"backgroundcolor":
+						{
+							"r": 0,
+							"g": 0.015685999765992165,
+							"b": 0.043136999011039734,
+							"a": 1
+						},
+						"foregroundcolor":
+						{
+							"r": 0,
+							"g": 0.26274499297142029,
+							"b": 0.40784299373626709,
+							"a": 1
+						},
+						"bordercolor":
+						{
+							"r": 0,
+							"g": 0.23529399931430817,
+							"b": 0.27058801054954529,
+							"a": 1
+						},
+						"borderthickness": 0.10000000000000001,
+						"cornerradius": 0
+					},
+					"pressed":
+					{
+						"backgroundcolor":
+						{
+							"r": 0,
+							"g": 0.027450999245047569,
+							"b": 0.074510000646114349,
+							"a": 1
+						},
+						"foregroundcolor":
+						{
+							"r": 0.21568599343299866,
+							"g": 0.80000001192092896,
+							"b": 1,
+							"a": 1
+						},
+						"bordercolor":
+						{
+							"r": 0,
+							"g": 0.44705900549888611,
+							"b": 0.50980401039123535,
+							"a": 1
+						},
+						"borderthickness": 0.10000000000000001,
+						"cornerradius": 0
+					},
+					"selected":
+					{
+						"backgroundcolor":
+						{
+							"r": 1,
+							"g": 1,
+							"b": 1,
+							"a": 1
+						},
+						"foregroundcolor":
+						{
+							"r": 0,
+							"g": 0,
+							"b": 0,
+							"a": 1
+						},
+						"bordercolor":
+						{
+							"r": 1,
+							"g": 0,
+							"b": 0,
+							"a": 1
+						},
+						"borderthickness": 0.10000000000000001,
+						"cornerradius": 0.5
+					}
+				},
+				"panelspacing": 10,
+				"layout": "NewEnumerator2",
+				"panel1":
+				{
+					"title": "SETTINGS",
+					"titlejustification": "Center",
+					"text": "Active Admins\r\n\r\nStarter in shop.\r\n\r\n50x Harvest\r\n50x Taming\r\n100x Maturation\r\nFishing Quality: 10x\r\nLoot Quality: 2.5x\r\nMovement speed enabled!\r\nTributes & Artifacts in WHITE DROPS!\r\n\r\nOPEN YOUR MAP TO USE THE DINO FINDER!",
+					"textjustification": "Left",
+					"backgroundcolor":
+					{
+						"r": 0,
+						"g": 0.0078429998829960823,
+						"b": 0.019608000293374062,
+						"a": 0.7019609808921814
+					},
+					"usecustombackgroundimage": false,
+					"custombackgroundimageurl": ""
+				},
+				"panel2":
+				{
+					"title": "RULES",
+					"titlejustification": "Center",
+					"text": "#1. Do not glitch, mesh, insult, be racist, exploit, grief, or cheat. \r\n\r\n#2. Forbidden to put a public teleporter.\r\n\r\n#3. No Spamming random structures or dinos. \r\n\r\n#4. No random turrets on the map. \r\n\r\n#5. Pick up your FOB after a raid. \r\n\r\n#6. Use of a dino or an item to enter in a rat hole is not allowed. [Teleporter, grappling hook, pelagornis, etc.]\r\n\r\n#7. Forbidden to spam bosses or tamed dinos at a raid. [You lag out the server.]\r\n\r\n#8. 2 bases per map. \r\n\r\n#9. No meshed structures or turrets.\r\n\r\n#10. No building or wandering dinos at:\r\n\r\nObelisks\r\nWyvern/Rock Drake/Deinonychus nests\r\nLava Golem/Ice Queen caves\r\nAb Zone Entrances\r\nSpawn zones\r\nWorld Borders \r\nAstraeos teleport zones\r\nExplorer Notes \r\nRadiation Cave - Lost Colony\r\n\r\n#11. No excessive spam around bases. \r\n\r\n#12. CLEAN UP YOUR RANDOM OPEN-WORLD STRUCTURES!!",
+					"textjustification": "Left",
+					"backgroundcolor":
+					{
+						"r": 0,
+						"g": 0.0078429998829960823,
+						"b": 0.019608000293374062,
+						"a": 0.7019609808921814
+					},
+					"usecustombackgroundimage": false,
+					"custombackgroundimageurl": ""
+				},
+				"panel3":
+				{
+					"title": "PANEL 3",
+					"titlejustification": "Left",
+					"text": "PANEL 3 - TEXT",
+					"textjustification": "Left",
+					"backgroundcolor":
+					{
+						"r": 0,
+						"g": 0.0078429998829960823,
+						"b": 0.019608000293374062,
+						"a": 0.7019609808921814
+					},
+					"usecustombackgroundimage": false,
+					"custombackgroundimageurl": ""
+				},
+				"panel4":
+				{
+					"title": "PANEL 4",
+					"titlejustification": "Left",
+					"text": "PANEL 4 - TEXT",
+					"textjustification": "Left",
+					"backgroundcolor":
+					{
+						"r": 0,
+						"g": 0.0078429998829960823,
+						"b": 0.019608000293374062,
+						"a": 0.7019609808921814
+					},
+					"usecustombackgroundimage": false,
+					"custombackgroundimageurl": ""
+				},
+				"panel5":
+				{
+					"title": "PANEL 5",
+					"titlejustification": "Left",
+					"text": "PANEL 5 - TEXT",
+					"textjustification": "Left",
+					"backgroundcolor":
+					{
+						"r": 0,
+						"g": 0.0078429998829960823,
+						"b": 0.019608000293374062,
+						"a": 0.7019609808921814
+					},
+					"usecustombackgroundimage": false,
+					"custombackgroundimageurl": ""
+				}
+			}
+		],
+		"links": [],
+		"linkbuttondefaultsettings":
+		{
+			"id": "",
+			"title": "",
+			"position": "NewEnumerator0",
+			"normal":
+			{
+				"backgroundcolor":
+				{
+					"r": 0.00060700002359226346,
+					"g": 0.028426000848412514,
+					"b": 0.07618500292301178,
+					"a": 1
+				},
+				"foregroundcolor":
+				{
+					"r": 1,
+					"g": 1,
+					"b": 1,
+					"a": 1
+				},
+				"bordercolor":
+				{
+					"r": 0,
+					"g": 0.44705900549888611,
+					"b": 0.50980401039123535,
+					"a": 1
+				},
+				"borderthickness": 0.10000000000000001,
+				"cornerradius": 0
+			},
+			"hovered":
+			{
+				"backgroundcolor":
+				{
+					"r": 0,
+					"g": 0.015685999765992165,
+					"b": 0.043136999011039734,
+					"a": 1
+				},
+				"foregroundcolor":
+				{
+					"r": 0,
+					"g": 0.26274499297142029,
+					"b": 0.40784299373626709,
+					"a": 1
+				},
+				"bordercolor":
+				{
+					"r": 0,
+					"g": 0.23529399931430817,
+					"b": 0.27058801054954529,
+					"a": 1
+				},
+				"borderthickness": 0.10000000000000001,
+				"cornerradius": 0
+			},
+			"pressed":
+			{
+				"backgroundcolor":
+				{
+					"r": 0,
+					"g": 0.027450999245047569,
+					"b": 0.074510000646114349,
+					"a": 1
+				},
+				"foregroundcolor":
+				{
+					"r": 0.21568599343299866,
+					"g": 0.80000001192092896,
+					"b": 1,
+					"a": 1
+				},
+				"bordercolor":
+				{
+					"r": 0,
+					"g": 0.44705900549888611,
+					"b": 0.50980401039123535,
+					"a": 1
+				},
+				"borderthickness": 0.10000000000000001,
+				"cornerradius": 0
+			},
+			"selected":
+			{
+				"backgroundcolor":
+				{
+					"r": 1,
+					"g": 1,
+					"b": 1,
+					"a": 1
+				},
+				"foregroundcolor":
+				{
+					"r": 0,
+					"g": 0,
+					"b": 0,
+					"a": 1
+				},
+				"bordercolor":
+				{
+					"r": 1,
+					"g": 0,
+					"b": 0,
+					"a": 1
+				},
+				"borderthickness": 0.10000000000000001,
+				"cornerradius": 0.5
+			}
+		},
+		"tabbuttondefaultsettings":
+		{
+			"id": "",
+			"title": "",
+			"position": "NewEnumerator0",
+			"normal":
+			{
+				"backgroundcolor":
+				{
+					"r": 0.00060700002359226346,
+					"g": 0.028426000848412514,
+					"b": 0.07618500292301178,
+					"a": 1
+				},
+				"foregroundcolor":
+				{
+					"r": 1,
+					"g": 1,
+					"b": 1,
+					"a": 1
+				},
+				"bordercolor":
+				{
+					"r": 0,
+					"g": 0.44705900549888611,
+					"b": 0.50980401039123535,
+					"a": 1
+				},
+				"borderthickness": 0.10000000000000001,
+				"cornerradius": 0
+			},
+			"hovered":
+			{
+				"backgroundcolor":
+				{
+					"r": 0,
+					"g": 0.015685999765992165,
+					"b": 0.043136999011039734,
+					"a": 1
+				},
+				"foregroundcolor":
+				{
+					"r": 0,
+					"g": 0.26274499297142029,
+					"b": 0.40784299373626709,
+					"a": 1
+				},
+				"bordercolor":
+				{
+					"r": 0,
+					"g": 0.23529399931430817,
+					"b": 0.27058801054954529,
+					"a": 1
+				},
+				"borderthickness": 0.10000000000000001,
+				"cornerradius": 0
+			},
+			"pressed":
+			{
+				"backgroundcolor":
+				{
+					"r": 0,
+					"g": 0.027450999245047569,
+					"b": 0.074510000646114349,
+					"a": 1
+				},
+				"foregroundcolor":
+				{
+					"r": 0.21568599343299866,
+					"g": 0.80000001192092896,
+					"b": 1,
+					"a": 1
+				},
+				"bordercolor":
+				{
+					"r": 0,
+					"g": 0.44705900549888611,
+					"b": 0.50980401039123535,
+					"a": 1
+				},
+				"borderthickness": 0.10000000000000001,
+				"cornerradius": 0
+			},
+			"selected":
+			{
+				"backgroundcolor":
+				{
+					"r": 1,
+					"g": 1,
+					"b": 1,
+					"a": 1
+				},
+				"foregroundcolor":
+				{
+					"r": 0,
+					"g": 0,
+					"b": 0,
+					"a": 1
+				},
+				"bordercolor":
+				{
+					"r": 1,
+					"g": 0,
+					"b": 0,
+					"a": 1
+				},
+				"borderthickness": 0.10000000000000001,
+				"cornerradius": 0.5
+			}
+		},
+		"paneldefaultbackgroundcolor":
+		{
+			"r": 0,
+			"g": 0.0078429998829960823,
+			"b": 0.019608000293374062,
+			"a": 0.7019609808921814
+		},
+		"iconsettings":
+		{
+			"showicon": true,
+			"hideafterduration": 20.299497604370117,
+			"usecustomicon": true,
+			"customiconurl": "https://png.pngtree.com/png-vector/20230822/ourmid/pngtree-line-dinosaur-emblem-with-pink-vector-png-image_6847918.png",
+			"usecustomtext": true,
+			"customtext": "Rules F2",
+			"customtextcolor":
+			{
+				"r": 0.99968886375427246,
+				"g": 0.48500001430511475,
+				"b": 1,
+				"a": 1
+			},
+			"openbuttonkey": "F2",
+			"position": "NewEnumerator3",
+			"iconmarginx": 0,
+			"iconmarginy": 0,
+			"iconopacity": 1,
+			"customtextopacity": 1,
+			"customtexthorizontalalignment": "HAlign_Center",
+			"customtextverticalalignment": "VAlign_Bottom",
+			"customtextfontsize": 11
+		},
+		"showsettings":
+		{
+			"onplayerlogon": true,
+			"fornewplayersonly": true,
+			"onnextplayerlogonversion": 0
+		},
+		"miscsettings":
+		{
+			"isplayerslistenabled": false,
+			"istribeslistenabled": false,
+			"isdinoscannerenabled": false
+		}
+	}
+}
